@@ -30,6 +30,7 @@ Task recipes for when you already know what you want to do.
 - [Install wmux-server by hand](./how-to/install-wmux-server-manually.md) — the headless Linux runtime behind "Add PC over SSH": download, verify, install layout, and its limits.
 - [Self-host wmux for a team](./how-to/self-host-wmux-for-a-team.md) — one isolated wmux per person behind Traefik and company sign-in, opened from a browser with nothing installed locally.
 - [Replay a browser flow](./how-to/replay-browser-flows.md) — record a working web flow and repeat it without reading a snapshot, what stops a replay, variables, and why a password step can never be stored.
+- [Verify screen reads and browser REPL recovery](./how-to/verify-screen-and-worker-recovery.md) — reproduce the fork's Windows checks for stale frames and worker exits between runs.
 - [Connect panes across your LAN PCs](./a2a-remote.md) — cross-PC A2A (experimental): pair two PCs with an invite, choose which panes to show, link panes, firewall setup, and troubleshooting.
 
 ## Reference
